@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Math Study Prep</title>
+    <style>
+        body { margin: 0; background: #000; color: #fff; font-family: sans-serif; text-align: center; }
+        .nav { background: #111; padding: 10px; display: flex; justify-content: space-around; border-bottom: 1px solid #333; }
+        .nav a { color: #007AFF; text-decoration: none; font-weight: bold; font-size: 14px; }
+        iframe { width: 100vw; height: calc(100vh - 50px); border: none; }
+        #game-container { width: 100%; height: 100vh; }
+    </style>
+</head>
+<body>
+
+<div class="nav">
+    <a href="#" onclick="loadGame('box')">Box Fight Champ</a>
+    <a href="#" onclick="loadGame('1v1')">1v1.LOL (Mirror)</a>
+</div>
+
+<div id="game-container">
+    <iframe id="game-frame" src="https://novistudios.itch.io"></iframe>
+</div>
+
+<script>
+    function loadGame(game) {
+        const frame = document.getElementById('game-frame');
+        if (game === 'box') {
+            frame.src = "https://novistudios.itch.io";
+        } else if (game === '1v1') {
+            // This is a common unblocked mirror for 1v1.lol
+            frame.src = "https://google-opensocial.googleusercontent.com";
+        }
+    }
+</script>
+
+</body>
+</html>
